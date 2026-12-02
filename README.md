@@ -222,6 +222,9 @@ flowchart LR
 <summary><b>🧪 Additional Coursework & Data Experiments</b></summary>
 <br>
 
+- [BDA403-6N — Agentic AI Lab Experiments](https://github.com/Vaibhav007-star/BDA403-6N-Agentic-AI) — Custom GPT Assistants & LLM Agent Workflows
+- [AgriSense — Smart Agriculture Agentic AI (LCA Unit I)](https://github.com/Vaibhav007-star/agrisense-agentic-ai-lca1) — Goal-Oriented Precision Agriculture Agent & Prompt Engineering
+- [AgriSense — Software Process Storyboard (CIA I)](https://github.com/Vaibhav007-star/agrisense-software-process-storyboard) ([🚀 Live Poster](https://agrisense-hybrid-storyboard.vercel.app)) — Incremental Process Model & Architecture
 - [Graph Theory Unit 1 — E-Content Website](https://github.com/vaibhav007-star/Graph-Theory-Unit-1-e-content-website)
 - [Cia-3A Case Study — Zomato Tableau Analytics](https://github.com/vaibhav007-star/Cia-3A-Case-Study-Zomato-Tableau)
 - [Non-Constant Variance & Serial Correlation Diagnostics](https://github.com/vaibhav007-star/Non-constant-Variance-and-Serial-Correlation-Diagnostics-and-Remedies)
