@@ -11,6 +11,9 @@
 </p>
 
 <p align="center">
+  <a href="https://vaibhav-lohchab.web.app">
+    <img src="https://img.shields.io/badge/Live_Portfolio-vaibhav--lohchab.web.app-38BDF8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Portfolio" />
+  </a>
   <a href="https://github.com/vaibhav007-star">
     <img src="https://img.shields.io/badge/GitHub-vaibhav007--star-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
@@ -22,6 +25,19 @@
   </a>
   <img src="https://komarev.com/ghpvc/?username=vaibhav007-star&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </p>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌐 Interactive Portfolio Website — [vaibhav-lohchab.web.app](https://vaibhav-lohchab.web.app)
+
+> **New here?** Explore my interactive portfolio for live project demos, AI/ML system case studies, technical skills, and direct contact.
+
+[![Visit Live Portfolio](https://img.shields.io/badge/🚀_Launch_Portfolio-vaibhav--lohchab.web.app-0EA5E9?style=for-the-badge)](https://vaibhav-lohchab.web.app)
+[![View Source Code](https://img.shields.io/badge/💻_Portfolio_Repo-vaibhav--portfolio-181717?style=for-the-badge&logo=github)](https://github.com/Vaibhav007-star/vaibhav-portfolio)
 
 </div>
 
@@ -282,6 +298,9 @@ flowchart LR
 <div align="center">
 
 <p align="center">
+  <a href="https://vaibhav-lohchab.web.app">
+    <img src="https://img.shields.io/badge/Portfolio-vaibhav--lohchab.web.app-38BDF8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://github.com/vaibhav007-star">
     <img src="https://img.shields.io/badge/GitHub-vaibhav007--star-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
